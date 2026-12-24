@@ -1,7 +1,7 @@
 @font-face{font-family:Anton;src:url(anton.woff2)}@font-face{font-family:DM;src:url(dm.woff2);font-weight:100 900}
 *{box-sizing:border-box;margin:0;padding:0}
 /* Colour scheme: change these three, the tints below follow */
-html{--brand:#0f4d3f;--accent:#d9f068;--ink:#0c1f1a;
+html{--brand:#17233f;--accent:#ff9d47;--ink:#0d1322;
 --tint:color-mix(in srgb,var(--brand) 8%,white);--line:color-mix(in srgb,var(--brand) 24%,white);--muted:color-mix(in srgb,var(--ink) 74%,white);--on-ink:color-mix(in srgb,var(--brand) 18%,white);
 scroll-behavior:smooth;scroll-padding:20px}
 body{font:500 17px/1.5 DM,sans-serif;color:var(--ink);letter-spacing:-.025em}
